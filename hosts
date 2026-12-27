@@ -3,70 +3,70 @@
 # CDN Url: https://gcore.jsdelivr.net/gh/wjz304/hosts@main/hosts
 # CDN Url: https://cdn.staticaly.com/gh/wjz304/hosts/main/hosts
 # DNS Servers: Google
-# Update at: 2026-12-27 12:00:57
+# Update at: 2026-12-27 20:34:37
 # GitHub Hosts Start
-185.199.108.153 github.io
-4.149.173.80    github.com
+185.199.111.153 github.io
+172.194.155.208 github.com
 185.199.108.105 github.blog
-140.82.112.17   github.community
+140.82.114.17   github.community
 20.29.134.17    api.github.com
-140.82.113.22   api.githubcopilot.com
-172.194.155.208 gist.github.com
+140.82.113.21   api.githubcopilot.com
+48.202.91.176   gist.github.com
 20.29.134.24    codeload.github.com
 140.82.113.22   central.github.com
-140.82.112.21   collector.github.com
-185.199.110.133 raw.github.com
-185.199.111.154 docs.github.com
+140.82.114.21   collector.github.com
+185.199.108.133 raw.github.com
+185.199.110.154 docs.github.com
 185.199.108.133 raw.githubusercontent.com
 185.199.108.133 camo.githubusercontent.com
-185.199.110.133 cloud.githubusercontent.com
-185.199.108.133 media.githubusercontent.com
+185.199.111.133 cloud.githubusercontent.com
+185.199.110.133 media.githubusercontent.com
 185.199.111.133 desktop.githubusercontent.com
-185.199.109.133 objects.githubusercontent.com
+185.199.108.133 objects.githubusercontent.com
 185.199.109.133 favicons.githubusercontent.com
-185.199.110.133 avatars5.githubusercontent.com
-185.199.109.133 avatars4.githubusercontent.com
-185.199.108.133 avatars3.githubusercontent.com
-185.199.109.133 avatars2.githubusercontent.com
-185.199.110.133 avatars1.githubusercontent.com
-185.199.110.133 avatars0.githubusercontent.com
-185.199.110.133 avatars.githubusercontent.com
-185.199.109.133 user-images.githubusercontent.com
+185.199.108.133 avatars5.githubusercontent.com
+185.199.108.133 avatars4.githubusercontent.com
+185.199.110.133 avatars3.githubusercontent.com
+185.199.110.133 avatars2.githubusercontent.com
+185.199.111.133 avatars1.githubusercontent.com
+185.199.108.133 avatars0.githubusercontent.com
+185.199.109.133 avatars.githubusercontent.com
+185.199.110.133 user-images.githubusercontent.com
 138.91.182.224  copilot-proxy.githubusercontent.com
-185.199.111.154 github-releases.githubusercontent.com
+185.199.110.154 github-releases.githubusercontent.com
 13.107.42.16    pipelines.actions.githubusercontent.com
 20.246.184.240  pipelinesghubeus7.actions.githubusercontent.com
 185.199.111.153 githubstatus.com
-140.82.112.21   collector.githubapp.com
-185.199.111.215 github.githubassets.com
-185.199.108.153 analytics.githubassets.com
-185.199.110.133 github.map.fastly.net
-151.101.129.194 github.global.ssl.fastly.net
-16.182.97.138   github-cloud.s3.amazonaws.com
-16.15.246.16    github-com.s3.amazonaws.com
-52.216.210.162  github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.165.253   github-production-user-asset-6210df.s3.amazonaws.com
-52.216.243.184  github-production-repository-file-5c1aeb.s3.amazonaws.com
+140.82.113.22   collector.githubapp.com
+185.199.109.215 github.githubassets.com
+185.199.111.153 analytics.githubassets.com
+185.199.108.133 github.map.fastly.net
+151.101.193.194 github.global.ssl.fastly.net
+52.216.214.234  github-cloud.s3.amazonaws.com
+16.15.237.155   github-com.s3.amazonaws.com
+16.15.238.139   github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.229.3     github-production-user-asset-6210df.s3.amazonaws.com
+52.216.28.112   github-production-repository-file-5c1aeb.s3.amazonaws.com
 # GitHub Hosts End
 # Docker Hosts Start
-100.31.168.214  registry.hub.docker.com
-172.64.144.69   hub.docker.com
-34.226.52.12    index.docker.io
-4.149.173.82    ghcr.io
+98.83.70.68     registry.hub.docker.com
+104.18.43.187   hub.docker.com
+100.56.124.203  index.docker.io
+20.29.134.18    ghcr.io
 108.177.98.82   gcr.io
 192.179.26.82   k8s.gcr.io
-100.29.47.95    quay.io
+3.228.125.168   quay.io
 # Docker Hosts End
 # TMM Hosts Start
-3.173.0.4       themoviedb.org
-3.169.173.22    www.themoviedb.org
-3.169.173.63    api.themoviedb.org
+3.169.173.116   themoviedb.org
+3.169.173.45    www.themoviedb.org
+18.161.6.73     api.themoviedb.org
 143.204.1.119   tmdb.org
-3.175.34.102    api.tmdb.org
-169.150.249.163 image.tmdb.org
+3.175.34.24     api.tmdb.org
+169.150.249.162 image.tmdb.org
 172.67.175.1    opensubtitles.org
-104.21.31.54    www.opensubtitles.org
+172.67.175.1    www.opensubtitles.org
 104.21.31.54    api.opensubtitles.org
-158.69.210.98   assets.fanart.tv
+158.69.209.125  assets.fanart.tv
 # TMM Hosts End
 # ING Hosts End
